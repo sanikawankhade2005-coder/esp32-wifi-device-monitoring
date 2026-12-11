@@ -1,0 +1,10 @@
+numRoom: 1
+room:
+  "1":
+    numEsp: 1
+    X: 3.0
+    Y: 2.5
+    EspCoor:
+      "1":
+        X: 3.0
+        Y: 2.5
