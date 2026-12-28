@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from packet_report import analyse_csv, pseudonymise
+from tools.packet_report import analyse_csv, pseudonymise
 
 
 class PacketReportTests(unittest.TestCase):
