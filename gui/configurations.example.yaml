@@ -1,3 +1,5 @@
+# Copy to configurations.yaml and set values for your own environment.
+# Coordinates are metres; the dashboard uses the first room's X/Y as its extent.
 numRoom: 1
 room:
   "1":

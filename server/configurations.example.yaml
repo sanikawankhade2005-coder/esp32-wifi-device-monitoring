@@ -1,11 +1,19 @@
 # Copy to configurations.yaml and set values for your own environment.
+# Never commit configurations.yaml itself - it is git-ignored.
+
+# --- MQTT transport -------------------------------------------------------
 MQTT_Broker: "127.0.0.1"
 MQTT_Port: 1883
 Keep_Alive_Interval: 60
 MQTT_Topic: "ETS/#"
 MQTT_username_fake_publisher: ""
 MQTT_username_listener: "sniffer-listener"
+# Broker password. Prefer the ETS_MQTT_PASSWORD environment variable instead.
+MQTT_password_listener: ""
 MQTT_Transport: "tcp"
+
+# --- Room layout ----------------------------------------------------------
+# Coordinates are metres and define the rectangle the GUI draws.
 numRoom: 1
 room:
   "1":
@@ -16,9 +24,16 @@ room:
       "1":
         X: 3.0
         Y: 2.5
+
+# --- MySQL ----------------------------------------------------------------
+# The password may also come from the ETS_DB_PASSWORD environment variable.
 username: "your_mysql_username"
 password: "CHANGE_ME"
 host: "127.0.0.1"
+port: 3306
+database: "ets"
+
+# --- Analysis tuning ------------------------------------------------------
 z_max: -75
 z_off: -20
 z_parameter: 4
